@@ -1,0 +1,10 @@
+/* Paleta de AC3, según la guía de marca v1.0 (sep-2026) */
+:root {
+  --ac3-azul: #001487;        /* principal */
+  --ac3-coral: #FF6B5D;       /* acento: un solo elemento coral por pieza */
+  --ac3-azul-noche: #000B45;  /* fondos oscuros y texto fuerte */
+  --ac3-niebla: #EEF1FA;      /* fondos claros */
+  --ac3-gris: #636B8F;        /* texto secundario */
+  --ac3-linea: #D9DDEB;       /* bordes y divisores */
+  --ac3-tinte: #C9D0F2;       /* texto claro sobre fondos oscuros */
+}
