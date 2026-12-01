@@ -4,6 +4,8 @@ Archivos oficiales de la identidad de la **Asociación de Cartografía Colaborat
 
 **Guía de marca (reglas de uso):** https://ac3colombia.github.io/marca/
 
+**Descargas:** cada carpeta tiene su página con vista previa, por ejemplo https://ac3colombia.github.io/marca/logos/ o https://ac3colombia.github.io/marca/iconos/
+
 ![Logo de AC3](logos/png/AC3_logo-horizontal-descriptor_color.png)
 
 ## Qué hay aquí
@@ -60,6 +62,14 @@ Cada una viene en:
 - **Sin modificarlos:** solo contorno, sin relleno, sombras ni degradados, y un solo punto coral.
 - **Todos del mismo tamaño** en una pieza. Están diseñados en una retícula de 24 px y se escalan en múltiplos (48, 72, 96…).
 - **Fondo:** la versión `azul` va sobre blanco o niebla; la versión `blanco` va sobre azul AC3.
+
+## Mantenimiento
+
+Si agregas o cambias archivos, regenera las páginas de las carpetas antes del commit:
+
+```
+python3 herramientas/generar_indices.py
+```
 
 ## Uso de la marca
 
